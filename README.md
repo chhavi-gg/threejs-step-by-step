@@ -8,6 +8,14 @@ Twelve 3D scenes, from your first shape to a galaxy of particles and a black hol
 
 ![A shape, light and shadow, an ocean, a galaxy and a black hole](docs/how.jpg)
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | People who want to make 3D on the web, from complete beginners to advanced |
+| **Know first** | A little JavaScript helps, but you can start by changing numbers |
+| **Why it matters** | 3D on the web opens with a link. Nobody has to install anything to see your work |
+| **At the end** | Twelve scenes you can change, and enough to make your own |
+| **Time and cost** | 30 to 60 minutes a step, free |
+
 ## The twelve steps
 
 ### Beginner
@@ -85,9 +93,18 @@ The page needs the internet, because three.js loads from a CDN. To check the ste
 
 All twelve scenes and all 36 ready-made changes run in Chrome at computer size, and the page was checked at phone size. It wasn't tested on real phones.
 
-## Where to go next
+## Three ideas to try
 
-- [WebXR Lessons](https://github.com/chhavi-gg/webxr-lessons): walk around in a 3D scene with a headset.
-- [XR Maths, Visualized](https://github.com/chhavi-gg/xr-math-visualized): the maths behind it, in pictures.
+- **Easy:** Change the colours and speed in step 1 until it feels like yours.
+- **Medium:** Put one scene on your own website as the first thing people see.
+- **Harder:** Make a particle scene that shows real information, such as the stars above your city.
+
+## Where this is used at work
+
+Product viewers, maps, games and websites use it. Job adverts call it "creative developer", "3D web developer" or "WebGL developer".
+
+## Next step
+
+Step inside your scene with [WebXR Lessons](https://github.com/chhavi-gg/webxr-lessons). The maths behind it is in [XR Maths, Visualized](https://github.com/chhavi-gg/xr-math-visualized). The whole route is in [the AR/VR path](https://github.com/chhavi-gg/xr-developer-roadmap).
 
 Built with [three.js](https://threejs.org) (MIT). This guide is under the MIT licence. See [LICENSE](LICENSE).
