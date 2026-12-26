@@ -4,37 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>three.js, step by step</title>
-<meta name="description" content="Build a lighthouse on an island in twelve small steps. Change the code in the page and see it at once.">
+<meta name="description" content="Twelve three.js scenes, from your first shape to a black hole. Read the code, change it, and see it at once.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="three.js, step by step">
-<meta property="og:description" content="Build a lighthouse on an island in twelve small steps.">
+<meta property="og:description" content="Twelve scenes, from your first shape to a galaxy and a black hole.">
 <meta property="og:url" content="https://chhavi-gg.github.io/threejs-step-by-step/">
-<meta property="og:image" content="https://chhavi-gg.github.io/threejs-step-by-step/docs/page.jpg">
-<link rel="icon" href="data:,">
+<meta property="og:image" content="https://chhavi-gg.github.io/threejs-step-by-step/docs/cover.jpg">
+<link rel="icon" href="img/logo.svg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav aria-label="Steps"><ol id="rail"></ol></nav>
+<header>
+  <a class="brand" href="#1"><img src="img/logo.svg" alt="" width="30" height="30">Learn <mark>three.js</mark></a>
+  <span class="links"><a class="code" href="https://github.com/chhavi-gg/threejs-step-by-step">Code on GitHub</a><a class="by" href="https://www.linkedin.com/in/chhavigg"><img src="img/linkedin.svg" alt="LinkedIn" width="20" height="20">chhavigg</a></span>
+</header>
+<nav id="strip" aria-label="Steps"></nav>
 <main>
-  <section id="lesson">
-    <p id="number"></p>
-    <h1 id="title"></h1>
-    <p id="text"></p>
+  <div class="top"><div><h1 id="title"></h1><p id="text"></p></div><div class="go"><button id="back">Back</button><button id="next" class="main">Next</button></div></div>
+  <section class="work">
+    <div id="stage"><p id="error" role="alert" hidden></p></div>
     <div id="code">
-      <div class="bar"><b id="file"></b><span class="key"><i></i>New in this step</span></div>
+      <div class="bar"><b id="file"></b><button id="undo" hidden>Put it back</button></div>
       <div id="paper"><pre id="marks" aria-hidden="true"></pre><textarea id="editor" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Code. Press Escape, then Tab, to leave."></textarea></div>
-      <div class="bar"><button id="run" class="main">Run my code</button><button id="undo">Undo my changes</button></div>
     </div>
-    <h2>Now change something</h2>
-    <ul id="tries"></ul>
   </section>
-  <section id="side">
-    <div id="result"><p id="wait">Loading the picture...</p><iframe id="view" title="The result of the code" sandbox="allow-scripts allow-same-origin"></iframe><p id="error" role="alert" hidden></p></div>
-    <p id="done"></p>
-    <div class="go"><button id="back">Back</button><button id="next" class="main">Next step</button></div>
-  </section>
+  <section class="try"><h2>Try a change</h2><div id="changes"></div><p>Or type in the code. The scene follows.</p></section>
+  <section id="notes" aria-label="The code, explained"></section>
 </main>
 <script type="module" src="page.js"></script>
 </body>
